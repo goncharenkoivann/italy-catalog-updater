@@ -1,0 +1,29 @@
+<script>
+/* Italy Property Concierge — Dynamic Catalog Auto-Loader
+   Paste into a T123 block at the bottom of https://jesoloappartment.com/catalog
+   Replace YOUR_GITHUB_USER/YOUR_REPO with your public GitHub repository. */
+(function() {
+  var FEED_URL = 'https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPO/main/catalog-data.json';
+  if (FEED_URL.indexOf('YOUR_GITHUB_USER') !== -1) return;
+  fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 3600000))
+    .then(function(r) { return r.ok ? r.json() : null; })
+    .then(function(data) {
+      if (!data || !Array.isArray(data.listings) || data.listings.length < 10) return;
+      if (typeof L !== 'undefined' && Array.isArray(L)) {
+        L.splice(0, L.length);
+        for (var i = 0; i < data.listings.length; i++) L.push(data.listings[i]);
+      }
+      if (data.asof) {
+        try { window.ASOF = data.asof; } catch (e) {}
+        document.querySelectorAll('[data-asof], .asof-date').forEach(function(el) {
+          el.textContent = data.asof;
+        });
+      }
+      if (typeof renderDirs === 'function') renderDirs();
+      if (typeof renderMag === 'function') renderMag();
+      if (typeof renderInvest === 'function') renderInvest();
+      if (typeof renderResults === 'function') renderResults();
+    })
+    .catch(function() { /* keep embedded fallback listings */ });
+})();
+</script>

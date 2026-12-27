@@ -1,0 +1,1205 @@
+{
+  "asof": "27.12.2026",
+  "listings": [
+    {
+      "r": "IPC-01",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": null,
+      "m": 75,
+      "b": 2,
+      "ba": 1,
+      "img": "1979583316",
+      "tg": [
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "5-й этаж в резиденции 2017 года: большой общий бассейн, терраса на юго-запад, мебель, крытая парковка, класс A3.",
+        "en": "Fifth floor in a 2017 residence with a large shared pool, south-west terrace, furniture and covered parking; energy class A3.",
+        "it": "Quinto piano in residence del 2017 con grande piscina condominiale, terrazzo a sud-ovest, arredato, posto auto coperto; classe A3."
+      }
+    },
+    {
+      "r": "IPC-02",
+      "c": "jesolo",
+      "z": "Lido Est",
+      "t": "apt",
+      "p": 410000,
+      "m": 65,
+      "b": 2,
+      "ba": 1,
+      "img": "2042027987",
+      "tg": [
+        "sea",
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "Первая линия: прямой выход на частный пляж, общий бассейн, терраса с фронтальным видом на море, парковка, мебель.",
+        "en": "Beachfront: direct access to a private beach, shared pool, terrace with a front sea view, parking, furnished.",
+        "it": "Fronte mare: accesso diretto alla spiaggia privata, piscina condominiale, terrazzo con vista mare frontale, posto auto, arredato."
+      }
+    },
+    {
+      "r": "IPC-04",
+      "c": "jesolo",
+      "z": "Lido Est",
+      "t": "apt",
+      "p": null,
+      "m": 80,
+      "b": 2,
+      "ba": 2,
+      "img": "1918344540",
+      "tg": [
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "d": {
+        "ru": "Новостройка от застройщика, сдача в 2027 году: терраса, тепловой насос, парковка, класс A4.",
+        "en": "New build sold by the developer, completion 2027: terrace, heat pump, parking, class A4.",
+        "it": "Nuova costruzione venduta dal costruttore, fine lavori 2027: terrazzo, pompa di calore, posto auto, classe A4."
+      }
+    },
+    {
+      "r": "IPC-05",
+      "c": "jesolo",
+      "z": "Lido Est",
+      "t": "apt",
+      "p": null,
+      "m": 76,
+      "b": 2,
+      "ba": 2,
+      "img": "2028803458",
+      "tg": [
+        "sea",
+        "pool",
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Новый дом, квартира на всю восточную сторону: вид на море, терраса 17 м², инфинити-бассейн, двойная парковка, класс A4.",
+        "en": "New building, unit spanning the whole east front: sea view, 17 m² terrace, infinity pool, double parking, class A4.",
+        "it": "Nuovo edificio, unità sull'intero fronte est: vista mare, terrazzo di 17 m², piscina a sfioro, doppio posto auto, classe A4."
+      }
+    },
+    {
+      "r": "IPC-06",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": null,
+      "m": 84,
+      "b": 2,
+      "ba": 1,
+      "img": "1977123466",
+      "tg": [
+        "sea",
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "8-й этаж башни у пьяццы Маццини: терраса на юг с видом на море, бассейн на крыше, гараж, полностью меблирована.",
+        "en": "8th floor of a tower by Piazza Mazzini: south terrace with sea view, rooftop pool, garage, fully furnished.",
+        "it": "Ottavo piano in torre vicino a Piazza Mazzini: terrazzo a sud vista mare, piscina sul tetto, garage, completamente arredato."
+      }
+    },
+    {
+      "r": "IPC-07",
+      "c": "jesolo",
+      "z": "Lido Ovest · Faro",
+      "t": "apt",
+      "p": null,
+      "m": 83,
+      "b": 2,
+      "ba": 1,
+      "img": "1875573519",
+      "tg": [
+        "pool",
+        "garden",
+        "garage"
+      ],
+      "d": {
+        "ru": "Первый этаж в резиденции 2020 года у пьяццы Нембер: сад, гараж, общий бассейн, солнечные панели, класс A4, мебель.",
+        "en": "Ground floor in a 2020 residence near Piazza Nember: garden, garage, shared pool, solar panels, class A4, furnished.",
+        "it": "Piano terra in residence del 2020 zona Piazza Nember: giardino, garage, piscina condominiale, fotovoltaico, classe A4, arredato."
+      }
+    },
+    {
+      "r": "IPC-08",
+      "c": "jesolo",
+      "z": "Lido Est",
+      "t": "apt",
+      "p": null,
+      "m": 140,
+      "b": 3,
+      "ba": 2,
+      "img": "",
+      "tg": [
+        "sea",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "3-й этаж у пьяццы Маркони: три террасы с видом на Адриатику, два гаража, автономное отопление, класс B.",
+        "en": "Third floor by Piazza Marconi: three terraces with Adriatic views, two garages, independent heating, class B.",
+        "it": "Terzo piano in Piazza Marconi: tre terrazzi vista Adriatico, due garage, riscaldamento autonomo, classe B."
+      }
+    },
+    {
+      "r": "IPC-10",
+      "c": "jesolo",
+      "z": "Lido Ovest · Faro",
+      "t": "apt",
+      "p": null,
+      "m": 96,
+      "b": 2,
+      "ba": 1,
+      "img": "2024940250",
+      "tg": [
+        "sea",
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Первая линия, дизайнерский интерьер: терраса около 50 м² на юго-запад, бассейн, гараж, тепловой насос.",
+        "en": "Seafront, designer interiors: about 50 m² south-west terrace, pool, garage, heat pump.",
+        "it": "Fronte mare, interni di design: terrazzo di circa 50 m² a sud-ovest, piscina, garage, pompa di calore."
+      }
+    },
+    {
+      "r": "IPC-11",
+      "c": "venezia",
+      "z": "San Polo · Rialto",
+      "t": "apt",
+      "p": null,
+      "m": 140,
+      "b": 2,
+      "ba": 2,
+      "img": "1887188002",
+      "tg": [
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Последний этаж у моста Риальто: недавний ремонт, деревянные балки, отапливаемый чердак.",
+        "en": "Top floor by the Rialto: recent renovation, exposed beams, heated attic.",
+        "it": "Ultimo piano a Rialto: ristrutturazione recente, travi a vista, soffitta riscaldata."
+      }
+    },
+    {
+      "r": "IPC-12",
+      "c": "venezia",
+      "z": "San Marco · San Samuele",
+      "t": "apt",
+      "p": null,
+      "m": 90,
+      "b": 2,
+      "ba": 1,
+      "img": "2007146428",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "Последний этаж, потолки 3,25 м, исторические полы, кладовая на первом этаже.",
+        "en": "Top floor, 3.25 m ceilings, original floors, ground-floor storage.",
+        "it": "Ultimo piano, soffitti di 3,25 m, pavimenti originali, ripostiglio al piano terra."
+      }
+    },
+    {
+      "r": "IPC-13",
+      "c": "venezia",
+      "z": "San Marco",
+      "t": "apt",
+      "p": null,
+      "m": 185,
+      "b": 2,
+      "ba": 3,
+      "img": "1974681038",
+      "tg": [
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Палаццо начала XVIII века: вид на Гранд-канал и мост Риальто, библиотека, мастер-спальня с гардеробной.",
+        "en": "Early-18th-century palazzo: Grand Canal and Rialto Bridge views, library, master suite with walk-in wardrobe.",
+        "it": "Palazzo dei primi del Settecento: vista Canal Grande e Ponte di Rialto, biblioteca, camera padronale con cabina armadio."
+      }
+    },
+    {
+      "r": "IPC-14",
+      "c": "padova",
+      "z": "Piazze · Duomo",
+      "t": "apt",
+      "p": 730000,
+      "m": 210,
+      "b": 2,
+      "ba": 2,
+      "img": "1887038494",
+      "tg": [
+        "historic",
+        "garage"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Исторический палаццо в центре: две спальни с отдельными ванными, отдельная кухня, гараж на две машины, большой погреб.",
+        "en": "Historic palazzo in the centre: two en-suite bedrooms, separate kitchen, two-car garage, large cellar.",
+        "it": "Palazzo storico in centro: due camere con bagno, cucina abitabile, garage doppio, ampia cantina."
+      }
+    },
+    {
+      "r": "IPC-15",
+      "c": "padova",
+      "z": "Savonarola",
+      "t": "apt",
+      "p": null,
+      "m": 108,
+      "b": 3,
+      "ba": 2,
+      "img": "",
+      "tg": [
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "d": {
+        "ru": "Новостройка класса A4: терраса, тёплые полы, тепловой насос, гараж и парковочное место.",
+        "en": "New build, class A4: terrace, underfloor heating, heat pump, garage and parking space.",
+        "it": "Nuova costruzione in classe A4: terrazzo, riscaldamento a pavimento, pompa di calore, box e posto auto."
+      }
+    },
+    {
+      "r": "IPC-16",
+      "c": "padova",
+      "z": "Prato della Valle",
+      "t": "apt",
+      "p": null,
+      "m": 158,
+      "b": 2,
+      "ba": 2,
+      "img": "1820828597",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "Отреставрированный дом в стиле либерти: вид на базилику, мастер-спальня с гардеробной и ванной.",
+        "en": "Restored Liberty-style building: Basilica view, master suite with walk-in wardrobe.",
+        "it": "Palazzo Liberty restaurato: vista Basilica, camera padronale con cabina armadio e bagno."
+      }
+    },
+    {
+      "r": "IPC-17",
+      "c": "padova",
+      "z": "Santa Sofia · Altinate",
+      "t": "apt",
+      "p": null,
+      "m": 283,
+      "b": 3,
+      "ba": 3,
+      "img": "",
+      "tg": [
+        "garden",
+        "historic",
+        "new"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Новая квартира на двух уровнях в историческом комплексе: сад более 100 м², консьерж, фитнес, видеонаблюдение.",
+        "en": "New two-level home in a historic complex: garden over 100 m², concierge, fitness area, video surveillance.",
+        "it": "Nuova abitazione su due livelli in complesso storico: giardino di oltre 100 m², portineria, area fitness, videosorveglianza."
+      }
+    },
+    {
+      "r": "IPC-18",
+      "c": "padova",
+      "z": "Prato della Valle",
+      "t": "apt",
+      "p": null,
+      "m": 150,
+      "b": 3,
+      "ba": 3,
+      "img": "2038474873",
+      "tg": [
+        "garage",
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Первый этаж после ремонта: кабинет на антресоли, крытая парковка, тёплые полы, сигнализация.",
+        "en": "Renovated ground floor: mezzanine study, covered parking, underfloor heating, alarm.",
+        "it": "Piano terra ristrutturato: soppalco studio, posto auto coperto, riscaldamento a pavimento, allarme."
+      }
+    },
+    {
+      "r": "IPC-19",
+      "c": "padova",
+      "z": "Piazze · Duomo",
+      "t": "apt",
+      "p": 355000,
+      "m": 55,
+      "b": 2,
+      "ba": 1,
+      "img": "",
+      "tg": [
+        "garden",
+        "historic"
+      ],
+      "d": {
+        "ru": "Исторический центр, после ремонта: гостиная с открытой кухней, собственный сад около 30 м², кондиционеры.",
+        "en": "Historic centre, renovated: open-plan living, private garden of about 30 m², air conditioning.",
+        "it": "Centro storico, ristrutturato: living open space, giardino esclusivo di circa 30 m², climatizzato."
+      }
+    },
+    {
+      "r": "IPC-20",
+      "c": "abano",
+      "z": "Abano Terme · Centro",
+      "t": "villa",
+      "p": null,
+      "m": 180,
+      "b": 4,
+      "ba": 3,
+      "img": "1804556575",
+      "tg": [
+        "garden",
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "d": {
+        "ru": "Новый отдельный дом класса A4: сад, терраса, гараж, тёплые полы, без расходов на кондоминиум.",
+        "en": "New detached house, class A4: garden, terrace, garage, underfloor heating, no condominium fees.",
+        "it": "Casa singola di nuova costruzione, classe A4: giardino, terrazzo, garage, riscaldamento a pavimento, nessuna spesa condominiale."
+      }
+    },
+    {
+      "r": "IPC-22",
+      "c": "abano",
+      "z": "Abano Terme · Centro",
+      "t": "pent",
+      "p": 795000,
+      "m": 295,
+      "b": 3,
+      "ba": 3,
+      "img": "1920450382",
+      "tg": [
+        "terrace",
+        "garage"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Пентхаус в 200 м от пешеходного центра: терраса 70 м², собственный лифт, двойной гараж, тёплые полы, умный дом.",
+        "en": "Penthouse 200 m from the pedestrian centre: 70 m² terrace, private lift, double garage, underfloor heating, home automation.",
+        "it": "Attico a 200 m dall'isola pedonale: terrazza di 70 m², ascensore privato, garage doppio, riscaldamento a pavimento, domotica."
+      }
+    },
+    {
+      "r": "IPC-23",
+      "c": "abano",
+      "z": "Abano Terme · Feriole",
+      "t": "villa",
+      "p": 780000,
+      "m": 308,
+      "b": 6,
+      "img": "1932128714",
+      "tg": [
+        "garden",
+        "terrace"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Вилла в тихом районе Фериоле: шесть спален, ухоженный сад, крытая веранда, таверна с камином.",
+        "en": "Villa in quiet Feriole: six bedrooms, landscaped garden, covered porch, tavern with fireplace.",
+        "it": "Villa nella tranquilla Feriole: sei camere, giardino curato, portico, taverna con caminetto."
+      }
+    },
+    {
+      "r": "IPC-25",
+      "c": "treviso",
+      "z": "Treviso · Duomo",
+      "t": "villa",
+      "p": 630000,
+      "m": 240,
+      "b": 4,
+      "ba": 3,
+      "img": "1789162017",
+      "tg": [
+        "terrace",
+        "historic"
+      ],
+      "d": {
+        "ru": "Дом около 1700 года в центре: четыре уровня, терраса и балкон, автономное отопление, без кондоминиума.",
+        "en": "House from around 1700 in the centre: four levels, terrace and balcony, independent heating, no condominium.",
+        "it": "Casa del 1700 circa in centro: quattro livelli, terrazzo e balcone, riscaldamento autonomo, nessun condominio."
+      }
+    },
+    {
+      "r": "IPC-27",
+      "c": "treviso",
+      "z": "Conegliano · Prosecco",
+      "t": "villa",
+      "p": 3850000,
+      "m": 4000,
+      "b": 9,
+      "img": "1889680020",
+      "tg": [
+        "pool",
+        "garden"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Вилла на холмах Просекко: три этажа, бассейн, камин, полная собственность. Площадь — по данным объявления.",
+        "en": "Villa in the Prosecco hills: three floors, pool, fireplace, full ownership. Area as stated in the listing.",
+        "it": "Villa sulle colline del Prosecco: tre piani, piscina, caminetto, piena proprietà. Superficie come da annuncio."
+      }
+    },
+    {
+      "r": "IPC-28",
+      "c": "treviso",
+      "z": "Cessalto",
+      "t": "estate",
+      "p": 4900000,
+      "m": 1800,
+      "b": 5,
+      "img": "2003035658",
+      "tg": [
+        "garden",
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Поместье: венецианская вилла около 500 м², историческая баркесса 600 м² и парк более 31 000 м².",
+        "en": "Estate: Venetian villa of about 500 m², historic 600 m² barchessa and over 31,000 m² of parkland.",
+        "it": "Tenuta: villa veneta di circa 500 m², barchessa storica di 600 m² e oltre 31.000 m² di parco."
+      }
+    },
+    {
+      "r": "IPC-29",
+      "c": "treviso",
+      "z": "Treviso · Centro storico",
+      "t": "villa",
+      "p": null,
+      "m": 510,
+      "b": null,
+      "ba": 3,
+      "src": "https://images-1.casa.it/800x600/listing/0/de/22/9a/816943707.jpg",
+      "tg": [
+        "garden",
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Палаццо около 1700 года: фрески, расписные потолки, частный сад, две парковки.",
+        "en": "Palazzo from around 1700: frescoes, painted ceilings, private garden, two parking spaces.",
+        "it": "Palazzo del 1700 circa: affreschi, soffitti decorati, giardino privato, due posti auto."
+      }
+    },
+    {
+      "r": "IPC-30",
+      "c": "venezia",
+      "z": "Santa Croce",
+      "t": "apt",
+      "p": 600000,
+      "m": 100,
+      "b": 1,
+      "ba": 1,
+      "img": "1981238240",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "Последний, третий этаж после ремонта: деревянные балки, вид на крыши, планировка на одну или две спальни, частично с мебелью.",
+        "en": "Renovated top (third) floor: exposed beams, rooftop views, layout for one or two bedrooms, partly furnished.",
+        "it": "Ultimo piano (terzo) ristrutturato: travi a vista, vista sui tetti, una o due camere a scelta, parzialmente arredato."
+      }
+    },
+    {
+      "r": "IPC-31",
+      "c": "venezia",
+      "z": "Dorsoduro · San Barnaba",
+      "t": "pent",
+      "p": null,
+      "m": 180,
+      "b": 3,
+      "ba": 2,
+      "img": "1948016054",
+      "tg": [
+        "terrace"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Последний этаж с лифтом у Кампо Санта-Маргерита: жилая терраса, три спальни, кладовая на первом этаже, сад кондоминиума.",
+        "en": "Top floor with lift near Campo Santa Margherita: usable terrace, three bedrooms, ground-floor storage, condominium garden.",
+        "it": "Ultimo piano con ascensore vicino a Campo Santa Margherita: terrazzo abitabile, tre camere, magazzino al piano terra, giardino condominiale."
+      }
+    },
+    {
+      "r": "IPC-32",
+      "c": "venezia",
+      "z": "San Polo · Santa Maria Mater Domini",
+      "t": "apt",
+      "p": 380000,
+      "m": 65,
+      "b": 1,
+      "ba": 1,
+      "img": "1962102370",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "Первый этаж после ремонта: окна на канал, деревянные балки, спальня, мебель.",
+        "en": "Renovated first floor: canal-facing windows, exposed beams, one bedroom, furnished.",
+        "it": "Primo piano ristrutturato: finestre sul canale, travi a vista, una camera, arredato."
+      }
+    },
+    {
+      "r": "IPC-33",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": null,
+      "m": 129,
+      "b": 3,
+      "ba": 2,
+      "img": "1978462914",
+      "tg": [
+        "sea",
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "6-й этаж резиденции Costa Blanca у пьяццы Аурора: терраса около 20 м² с видом на море, бассейн, двойной гараж, мебель.",
+        "en": "Sixth floor of Residence Costa Blanca near Piazza Aurora: about 20 m² sea-view terrace, pool, double garage, furnished.",
+        "it": "Sesto piano del Residence Costa Blanca vicino a Piazza Aurora: terrazzo di circa 20 m² vista mare, piscina, garage doppio, arredato."
+      }
+    },
+    {
+      "r": "IPC-34",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": null,
+      "m": 75,
+      "b": 2,
+      "ba": 2,
+      "img": "1987052066",
+      "tg": [
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "Резиденция у пьяццы Маццини с бассейном, спортзалом и сауной: терраса около 20 м² над бассейном, крытая парковка, класс A4.",
+        "en": "Residence near Piazza Mazzini with pool, gym and sauna: about 20 m² terrace over the pool, covered parking, class A4.",
+        "it": "Residence vicino a Piazza Mazzini con piscina, palestra e sauna: terrazzo di circa 20 m² sulla piscina, posto auto coperto, classe A4."
+      }
+    },
+    {
+      "r": "IPC-35",
+      "c": "jesolo",
+      "z": "Lido Ovest · Faro",
+      "t": "apt",
+      "p": null,
+      "m": 76,
+      "b": 2,
+      "ba": 1,
+      "img": "1985091606",
+      "tg": [
+        "pool",
+        "terrace",
+        "garden",
+        "garage"
+      ],
+      "d": {
+        "ru": "Первый этаж в недавно построенной резиденции в 500 м от моря: сад, терраса, общий бассейн, парковка под навесом, класс A4, мебель.",
+        "en": "Ground floor in a recently built residence 500 m from the sea: garden, terrace, shared pool, covered parking, class A4, furnished.",
+        "it": "Piano terra in residence di recente costruzione a 500 m dal mare: giardino, terrazzo, piscina condominiale, posto auto coperto, classe A4, arredato."
+      }
+    },
+    {
+      "r": "IPC-36",
+      "c": "padova",
+      "z": "Guizza",
+      "t": "villa",
+      "p": null,
+      "m": 200,
+      "b": 2,
+      "ba": 3,
+      "img": "1996796032",
+      "tg": [
+        "garden",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "Отдельный дом на трёх уровнях в ухоженном саду: у каждой спальни своя терраса, крытая веранда, две парковки.",
+        "en": "Detached three-level house in a landscaped garden: each bedroom has its own terrace, covered porch, two parking spaces.",
+        "it": "Casa singola su tre livelli in giardino curato: ogni camera con terrazzo, portico, due posti auto."
+      }
+    },
+    {
+      "r": "IPC-37",
+      "c": "padova",
+      "z": "Piazze · Duomo",
+      "t": "apt",
+      "p": 598000,
+      "m": 181,
+      "b": 2,
+      "ba": 2,
+      "img": "1910489968",
+      "tg": [
+        "terrace"
+      ],
+      "d": {
+        "ru": "10-й этаж с панорамой на крыши Падуи, ремонт 2016 года: отдельная кухня, гардеробная, небольшая терраса, погреб.",
+        "en": "Tenth floor with a panoramic view over Padua, renovated in 2016: separate kitchen, walk-in closet, small terrace, cellar.",
+        "it": "Decimo piano con vista sui tetti di Padova, ristrutturato nel 2016: cucina abitabile, cabina armadio, piccolo terrazzo, cantina."
+      }
+    },
+    {
+      "r": "IPC-38",
+      "c": "abano",
+      "z": "Abano Terme · Centro",
+      "t": "villa",
+      "p": 540000,
+      "m": 162,
+      "b": 4,
+      "ba": 3,
+      "img": "1941741172",
+      "tg": [
+        "garden",
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "d": {
+        "ru": "Новая одноэтажная вилла класса A4: сад около 385 м², террасы около 62 м², два гаража, тёплые полы, тепловой насос.",
+        "en": "New single-storey villa, class A4: about 385 m² garden, about 62 m² of terraces, two garages, underfloor heating, heat pump.",
+        "it": "Nuova villa su un livello, classe A4: giardino di circa 385 m², terrazzi di circa 62 m², due garage, riscaldamento a pavimento, pompa di calore."
+      }
+    },
+    {
+      "r": "IPC-39",
+      "c": "treviso",
+      "z": "Treviso · Viale Luzzatti",
+      "t": "villa",
+      "p": null,
+      "m": 438,
+      "b": 4,
+      "ba": 3,
+      "img": "1961055900",
+      "tg": [
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Отдельная вилла на трёх уровнях в 500 м от исторического центра: четыре спальни с ванными, терраса около 40 м², лифт, класс A4.",
+        "en": "Detached three-level villa 500 m from the historic centre: four en-suite bedrooms, about 40 m² terrace, lift, class A4.",
+        "it": "Villa singola su tre livelli a 500 m dal centro storico: quattro camere con bagno, terrazzo di circa 40 m², ascensore, classe A4."
+      }
+    },
+    {
+      "r": "IPC-40",
+      "c": "treviso",
+      "z": "Treviso · Selvana",
+      "t": "villa",
+      "p": null,
+      "m": 237,
+      "b": 3,
+      "ba": 3,
+      "img": "1938123260",
+      "tg": [
+        "garden",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "Вилла на трёх уровнях: сад 300 м², терраса, таверна, гараж и парковка, автономное отопление.",
+        "en": "Three-level villa: 300 m² garden, terrace, tavern, garage and parking space, independent heating.",
+        "it": "Villa su tre livelli: giardino di 300 m², terrazzo, taverna, garage e posto auto, riscaldamento autonomo."
+      }
+    },
+    {
+      "r": "IPC-41",
+      "c": "venezia",
+      "z": "San Marco · San Zulian",
+      "t": "pent",
+      "p": null,
+      "m": 135,
+      "b": 2,
+      "ba": 3,
+      "img": "1897814498",
+      "tg": [
+        "terrace",
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "4-й этаж у площади Сан-Марко: венецианская альтана 35 м², свет с трёх сторон, деревянные балки, вторая спальня с ванной.",
+        "en": "Fourth floor near St Mark's Square: 35 m² Venetian roof terrace (altana), light on three sides, exposed beams, second bedroom with its own bathroom.",
+        "it": "Quarto piano vicino a Piazza San Marco: altana veneziana di 35 m², luce su tre lati, travi a vista, seconda camera con bagno."
+      }
+    },
+    {
+      "r": "IPC-42",
+      "c": "treviso",
+      "z": "Treviso · San Nicolò",
+      "t": "pent",
+      "p": null,
+      "m": 170,
+      "b": 3,
+      "ba": 2,
+      "img": "2029912110",
+      "tg": [
+        "terrace",
+        "garage"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Пентхаус на последнем этаже с лифтом: терраса около 90 м² с видом на реку Силе, ремонт 2021 года, мебель, гараж рядом.",
+        "en": "Top-floor penthouse with lift: about 90 m² terrace over the Sile river, renovated in 2021, furnished, garage nearby.",
+        "it": "Attico all'ultimo piano con ascensore: terrazza di circa 90 m² sul Sile, ristrutturato nel 2021, arredato, garage nelle vicinanze."
+      }
+    },
+    {
+      "r": "IPC-43",
+      "c": "treviso",
+      "z": "Treviso · Piazza del Grano",
+      "t": "apt",
+      "p": 2000000,
+      "m": 400,
+      "b": 4,
+      "ba": 3,
+      "tg": [
+        "garden",
+        "terrace",
+        "garage",
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Квартира в палаццо 1800 года в центре: собственный сад около 140 м², две террасы, двойной гараж и две парковки.",
+        "en": "Home in an 1800 palazzo in the centre: private garden of about 140 m², two terraces, double garage and two parking spaces.",
+        "it": "Abitazione in palazzo del 1800 in centro: giardino privato di circa 140 m², due terrazze, garage doppio e due posti auto."
+      }
+    },
+    {
+      "r": "IPC-44",
+      "c": "jesolo",
+      "z": "Lido Ovest · Faro",
+      "t": "pent",
+      "p": null,
+      "m": 146,
+      "b": 3,
+      "ba": 2,
+      "img": "",
+      "tg": [
+        "pool",
+        "terrace",
+        "new"
+      ],
+      "d": {
+        "ru": "Пентхаус в доме 2025 года: лифт прямо в квартиру, терраса по периметру, солярий с джакузи-бассейном, два общих бассейна, мебель, класс A3.",
+        "en": "Penthouse in a 2025 building: private lift into the flat, wrap-around terrace, solarium with heated hydromassage pool, two shared pools, furnished, class A3.",
+        "it": "Attico in edificio del 2025: ascensore privato in casa, terrazzo perimetrale, solarium con vasca idromassaggio riscaldata, due piscine condominiali, arredato, classe A3."
+      }
+    },
+    {
+      "r": "IPC-45",
+      "c": "abano",
+      "z": "Abano Terme · Centro",
+      "t": "pent",
+      "p": null,
+      "m": 187,
+      "b": 2,
+      "ba": 2,
+      "img": "1837152299",
+      "tg": [
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "Пентхаус на двух уровнях с лифтом: гостиная с панорамными окнами на парк, две небольшие террасы, гараж, рядом пешеходный центр и термы.",
+        "en": "Two-level penthouse with lift: living room with full-height windows over the park, two small terraces, garage, near the pedestrian centre and spas.",
+        "it": "Attico su due livelli con ascensore: soggiorno con vetrate sul parco, due piccoli terrazzi, garage, vicino all'isola pedonale e alle terme."
+      }
+    },
+    {
+      "r": "IPC-46",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": null,
+      "m": 125,
+      "b": 3,
+      "ba": 2,
+      "img": "1989221572",
+      "tg": [
+        "sea",
+        "terrace"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Первая линия у пьяццы Драго: 1-й этаж с лифтом, терраса 35 м² по периметру с видом на море, мебель, кондиционеры.",
+        "en": "Beachfront near Piazza Drago: first floor with lift, 35 m² wrap-around sea-view terrace, furnished, air conditioning.",
+        "it": "Fronte mare vicino a Piazza Drago: primo piano con ascensore, terrazzo perimetrale di 35 m² vista mare, arredato, climatizzato."
+      }
+    },
+    {
+      "r": "IPC-47",
+      "c": "venezia",
+      "z": "Murano",
+      "t": "apt",
+      "p": null,
+      "m": 236,
+      "b": 3,
+      "ba": 2,
+      "img": "1829324423",
+      "tg": [
+        "terrace"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Квартира в доме на фондаменте Мурано: вид на Гранд-канал Мурано и лагуну, жилая терраса около 30 м², мраморные полы, без расходов на кондоминиум.",
+        "en": "Apartment on a Murano fondamenta: views of Murano's Grand Canal and the lagoon, usable terrace of about 30 m², marble floors, no condominium fees.",
+        "it": "Appartamento in fondamenta a Murano: vista sul Canal Grande di Murano e sulla laguna, terrazzo abitabile di circa 30 m², pavimenti in marmo, nessuna spesa condominiale."
+      }
+    },
+    {
+      "r": "IPC-48",
+      "c": "venezia",
+      "z": "Lido di Venezia",
+      "t": "villa",
+      "p": null,
+      "m": 390,
+      "b": 4,
+      "ba": 2,
+      "img": "1383322679",
+      "tg": [
+        "garden",
+        "terrace"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Отдельная вилла 1905 года архитектора Гвидо Костанте Суллама: внутренний сад, терраса и балкон, автономное отопление и кондиционеры.",
+        "en": "Detached villa built in 1905 by architect Guido Costante Sullam: inner garden, terrace and balcony, independent heating and air conditioning.",
+        "it": "Villa singola del 1905 dell'architetto Guido Costante Sullam: giardino interno, terrazzo e balcone, riscaldamento autonomo e climatizzazione."
+      }
+    },
+    {
+      "r": "IPC-49",
+      "c": "venezia",
+      "z": "Lido di Venezia",
+      "t": "villa",
+      "p": null,
+      "m": 330,
+      "b": 4,
+      "ba": 2,
+      "img": "1700921334",
+      "tg": [
+        "garden",
+        "terrace",
+        "garage"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Отдельная вилла в южной части острова Лидо: большой сад с соснами, терраса, гараж на две машины и две парковки, таверна.",
+        "en": "Detached villa in the southern part of the Lido: large garden with pines, terrace, two-car garage plus two parking spaces, tavern.",
+        "it": "Villa singola nella parte sud del Lido: ampio giardino con pini, terrazzo, box doppio e due posti auto, taverna."
+      }
+    },
+    {
+      "r": "IPC-50",
+      "c": "treviso",
+      "z": "Treviso · Piazza San Francesco",
+      "t": "pent",
+      "p": 995000,
+      "m": 209,
+      "b": 3,
+      "ba": 2,
+      "img": "1996480316",
+      "tg": [
+        "terrace",
+        "historic"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Пентхаус на 3–4 этажах с лифтом в центре: терраса, тёплые полы, сигнализация, консьерж; места в гараже продаются отдельно.",
+        "en": "Penthouse over the 3rd and 4th floors with lift in the centre: terrace, underfloor heating, alarm, caretaker; garage spaces sold separately.",
+        "it": "Attico su terzo e quarto piano con ascensore in centro: terrazzo, riscaldamento a pavimento, allarme, custode; posti auto in garage acquistabili a parte."
+      }
+    },
+    {
+      "r": "IPC-51",
+      "c": "treviso",
+      "z": "Treviso · San Nicolò",
+      "t": "apt",
+      "p": 625000,
+      "m": 110,
+      "b": 3,
+      "ba": 2,
+      "img": "2035542610",
+      "tg": [
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "1-й этаж в доме с лифтом: две небольшие террасы, отдельная кухня с мебелью, деревянные полы, гараж.",
+        "en": "First floor in a building with lift: two small terraces, separate furnished kitchen, wooden floors, garage.",
+        "it": "Primo piano in stabile con ascensore: due terrazzini, cucina separata arredata, pavimenti in legno, garage."
+      }
+    },
+    {
+      "r": "IPC-52",
+      "c": "abano",
+      "z": "Abano Terme · Monterosso",
+      "t": "villa",
+      "p": null,
+      "m": 300,
+      "b": 3,
+      "img": "1964892556",
+      "tg": [
+        "garden"
+      ],
+      "d": {
+        "ru": "Отремонтированный загородный дом: собственный парк 5000 м², вид на Эуганские холмы, кухня более 35 м², камин.",
+        "en": "Renovated country house: 5,000 m² private park, views of the Euganean Hills, kitchen of over 35 m², fireplace.",
+        "it": "Casale ristrutturato: parco privato di 5.000 m², vista sui Colli Euganei, cucina di oltre 35 m², caminetto."
+      }
+    },
+    {
+      "r": "IPC-53",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": null,
+      "m": 60,
+      "b": 2,
+      "ba": 1,
+      "img": "",
+      "tg": [
+        "sea",
+        "pool",
+        "terrace",
+        "garage"
+      ],
+      "d": {
+        "ru": "12-й этаж башни Marlin Tower: терраса более 30 м² с видом на море, бассейн, парковка, тёплые полы, класс A3.",
+        "en": "12th floor of the Marlin Tower: terrace of over 30 m² with sea view, pool, parking space, underfloor heating, class A3.",
+        "it": "Dodicesimo piano della Marlin Tower: terrazzo di oltre 30 m² vista mare, piscina, posto auto, riscaldamento a pavimento, classe A3."
+      }
+    },
+    {
+      "r": "IPC-54",
+      "c": "venezia",
+      "z": "Cannaregio · Santi Apostoli",
+      "t": "apt",
+      "p": 580000,
+      "m": 92,
+      "b": 1,
+      "ba": 1,
+      "img": "1938837170",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "1-й этаж в историческом здании у церкви Мираколи: полный ремонт, вид на две площади, мебель, кладовая, кондиционеры.",
+        "en": "First floor in a historic building near the Miracoli church: fully renovated, views over two squares, furnished, storage room, air conditioning.",
+        "it": "Primo piano in edificio storico vicino alla chiesa dei Miracoli: completamente ristrutturato, vista su due campi, arredato, magazzino, aria condizionata."
+      }
+    },
+    {
+      "r": "IPC-55",
+      "c": "venezia",
+      "z": "San Polo · Frari",
+      "t": "apt",
+      "p": 570000,
+      "m": 100,
+      "b": 1,
+      "ba": 2,
+      "img": "1979495134",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "2-й этаж после ремонта у Сан-Рокко и Фрари: балкон с видом на канал и мост, деревянные балки, мебель на заказ; вторая спальня сейчас объединена с гостиной.",
+        "en": "Renovated second floor near San Rocco and the Frari: small balcony over a canal and bridge, exposed beams, custom furniture; the second bedroom is now part of the living room.",
+        "it": "Secondo piano ristrutturato vicino a San Rocco e ai Frari: poggiolo con vista su canale e ponte, travi a vista, arredi su misura; la seconda camera è ora unita al soggiorno."
+      }
+    },
+    {
+      "r": "IPC-56",
+      "c": "venezia",
+      "z": "Cannaregio · Fondamenta Savorgnan",
+      "t": "apt",
+      "p": null,
+      "m": 100,
+      "b": 2,
+      "ba": 1,
+      "img": "1964870718",
+      "tg": [
+        "historic"
+      ],
+      "d": {
+        "ru": "Квартира в доме на две семьи с видом на канал: две спальни, большой чердак, требует полного ремонта, без расходов на кондоминиум.",
+        "en": "Apartment in a two-unit building with canal views: two bedrooms, large attic, needs full renovation, no condominium fees.",
+        "it": "Appartamento in stabile di due unità con vista sul canale: due camere, ampia soffitta, da ristrutturare completamente, nessuna spesa condominiale."
+      }
+    },
+    {
+      "r": "IPC-57",
+      "c": "treviso",
+      "z": "Treviso · Pescheria",
+      "t": "apt",
+      "p": null,
+      "m": 100,
+      "b": 2,
+      "ba": 2,
+      "img": "2032932902",
+      "tg": [
+        "garage",
+        "historic"
+      ],
+      "d": {
+        "ru": "1-й этаж с лифтом в историческом доме у каналов Пескерии: две спальни, гараж 18 м², погреб, требует ремонта.",
+        "en": "First floor with lift in a historic building by the Pescheria canals: two bedrooms, 18 m² garage, cellar, needs renovation.",
+        "it": "Primo piano con ascensore in palazzo storico sui canali della Pescheria: due camere, garage di 18 m², cantina, da ristrutturare."
+      }
+    },
+    {
+      "r": "IPC-58",
+      "c": "treviso",
+      "z": "Treviso · Viale Luzzatti",
+      "t": "pent",
+      "p": null,
+      "m": 130,
+      "b": 3,
+      "ba": 2,
+      "img": "2036947282",
+      "tg": [
+        "garage"
+      ],
+      "d": {
+        "ru": "Пентхаус на последнем этаже с лифтом рядом с центром: три спальни, панорамные окна на зелень, гараж и погреб, класс A1.",
+        "en": "Top-floor penthouse with lift near the centre: three bedrooms, panoramic windows onto greenery, garage and cellar, class A1.",
+        "it": "Attico all'ultimo piano con ascensore vicino al centro: tre camere, vetrate sul verde, garage e cantina, classe A1."
+      }
+    },
+    {
+      "r": "IPC-59",
+      "c": "treviso",
+      "z": "Treviso · Castello d'Amore",
+      "t": "apt",
+      "p": 650000,
+      "m": 110,
+      "b": 3,
+      "ba": 2,
+      "img": "2033029510",
+      "tg": [
+        "terrace",
+        "garage",
+        "new"
+      ],
+      "d": {
+        "ru": "Новостройка класса A4 у городских стен: две террасы около 82 и 45 м², тёплые полы, тепловой насос, два места в гараже.",
+        "en": "New class A4 build by the city walls: two terraces of about 82 and 45 m², underfloor heating, heat pump, two garage spaces.",
+        "it": "Nuova costruzione in classe A4 vicino alle mura: due terrazzi di circa 82 e 45 m², riscaldamento a pavimento, pompa di calore, due posti auto in garage."
+      }
+    },
+    {
+      "r": "IPC-60",
+      "c": "jesolo",
+      "z": "Piazza Drago",
+      "t": "pent",
+      "p": null,
+      "m": 140,
+      "b": 3,
+      "ba": 2,
+      "src": "https://image.onoffice.de/smart20/Objekte/Immobiliare-stella/213/8aebd0af-08bc-4553-8ee7-80be6606d6fc.jpg",
+      "tg": [
+        "terrace",
+        "new"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Пентхаус в новой 10-этажной резиденции Up Town на площади Пьяцца Драго (9 квартир), класс A4. Код 671C.",
+        "en": "Penthouse in the new 10-storey Up Town residence on Piazza Drago (9 units), energy class A4. Ref. 671C.",
+        "it": "Attico nel nuovo residence di 10 piani Up Town in Piazza Drago (9 unità), classe A4. Cod. 671C."
+      }
+    },
+    {
+      "r": "IPC-61",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": 895000,
+      "m": 53,
+      "b": 2,
+      "ba": 1,
+      "src": "https://image.onoffice.de/smart20/Objekte/Immobiliare-stella/2243/d28db723-e442-4126-b364-aea4e6f60e8b.jpg",
+      "tg": [
+        "pool",
+        "new"
+      ],
+      "inv": 1,
+      "d": {
+        "ru": "Трёхкомнатные апартаменты в новостройке 2024 года с бассейном в Lido Centro Ovest, класс A4. Код 937P.",
+        "en": "Two-bedroom apartment in a 2024 building with a pool in Lido Centro Ovest, energy class A4. Ref. 937P.",
+        "it": "Trilocale in complesso del 2024 con piscina a Lido Centro Ovest, classe A4. Cod. 937P."
+      }
+    },
+    {
+      "r": "IPC-62",
+      "c": "jesolo",
+      "z": "Lido Centro Ovest",
+      "t": "apt",
+      "p": 430000,
+      "m": 79,
+      "b": 3,
+      "ba": 2,
+      "src": "https://image.onoffice.de/smart20/Objekte/Immobiliare-stella/2285/f8e38a25-0a20-405d-a869-3a1648c7fc2c.jpg",
+      "tg": [
+        "sea",
+        "new"
+      ],
+      "d": {
+        "ru": "Просторные апартаменты в доме 2025 года с боковым видом на море рядом с пляжем в Lido Centro Ovest, класс A4. Код 943C.",
+        "en": "Spacious apartment in a 2025 building with a side sea view near the beach in Lido Centro Ovest, energy class A4. Ref. 943C.",
+        "it": "Ampio appartamento del 2025 con vista mare laterale vicino alla spiaggia a Lido Centro Ovest, classe A4. Cod. 943C."
+      }
+    },
+    {
+      "r": "IPC-63",
+      "c": "jesolo",
+      "z": "Viale Venezia · Residence Soraya",
+      "t": "apt",
+      "p": null,
+      "m": null,
+      "b": 2,
+      "ba": null,
+      "src": "data:image/jpeg;base64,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",
+      "tg": [
+        "sea",
+        "terrace",
+        "new"
+      ],
+      "d": {
+        "ru": "Апартаменты в новой резиденции Residence Soraya на Viale Venezia (Immobiliare Stella): светлая гостиная с кухней, две спальни и терраса.",
+        "en": "Apartment in the new Residence Soraya on Viale Venezia (Immobiliare Stella): bright open-plan living area, two bedrooms and terrace.",
+        "it": "Appartamento nel nuovo Residence Soraya in Viale Venezia (Immobiliare Stella): zona giorno luminosa, due camere e terrazzo."
+      }
+    }
+  ]
+}
