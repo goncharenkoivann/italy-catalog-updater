@@ -3,7 +3,7 @@
    Paste into a T123 block at the bottom of https://jesoloappartment.com/catalog
    Replace YOUR_GITHUB_USER/YOUR_REPO with your public GitHub repository. */
 (function() {
-  var FEED_URL = 'https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPO/main/catalog-data.json';
+  var FEED_URL = 'https://raw.githubusercontent.com/goncharenkoivann/italy-catalog-updater/main/catalog-data.json';
   if (FEED_URL.indexOf('YOUR_GITHUB_USER') !== -1) return;
   fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 3600000))
     .then(function(r) { return r.ok ? r.json() : null; })
