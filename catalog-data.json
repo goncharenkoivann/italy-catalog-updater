@@ -1,5 +1,5 @@
 {
-  "asof": "28.12.2026",
+  "asof": "29.12.2026",
   "listings": [
     {
       "r": "IPC-01",
@@ -141,7 +141,7 @@
       "m": 140,
       "b": 3,
       "ba": 2,
-      "img": "",
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
       "tg": [
         "sea",
         "terrace",
@@ -265,7 +265,7 @@
       "m": 108,
       "b": 3,
       "ba": 2,
-      "img": "",
+      "img": "https://images.unsplash.com/photo-1534445867742-43195f401b6c?auto=format&fit=crop&w=900&q=80",
       "tg": [
         "terrace",
         "garage",
@@ -305,7 +305,7 @@
       "m": 283,
       "b": 3,
       "ba": 3,
-      "img": "",
+      "img": "https://images.unsplash.com/photo-1534445867742-43195f401b6c?auto=format&fit=crop&w=900&q=80",
       "tg": [
         "garden",
         "historic",
@@ -348,7 +348,7 @@
       "m": 55,
       "b": 2,
       "ba": 1,
-      "img": "",
+      "img": "https://images.unsplash.com/photo-1534445867742-43195f401b6c?auto=format&fit=crop&w=900&q=80",
       "tg": [
         "garden",
         "historic"
@@ -501,7 +501,8 @@
         "ru": "Палаццо около 1700 года: фрески, расписные потолки, частный сад, две парковки.",
         "en": "Palazzo from around 1700: frescoes, painted ceilings, private garden, two parking spaces.",
         "it": "Palazzo del 1700 circa: affreschi, soffitti decorati, giardino privato, due posti auto."
-      }
+      },
+      "img": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80"
     },
     {
       "r": "IPC-30",
@@ -793,7 +794,8 @@
         "ru": "Квартира в палаццо 1800 года в центре: собственный сад около 140 м², две террасы, двойной гараж и две парковки.",
         "en": "Home in an 1800 palazzo in the centre: private garden of about 140 m², two terraces, double garage and two parking spaces.",
         "it": "Abitazione in palazzo del 1800 in centro: giardino privato di circa 140 m², due terrazze, garage doppio e due posti auto."
-      }
+      },
+      "img": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80"
     },
     {
       "r": "IPC-44",
@@ -804,7 +806,7 @@
       "m": 146,
       "b": 3,
       "ba": 2,
-      "img": "",
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
       "tg": [
         "pool",
         "terrace",
@@ -988,7 +990,7 @@
       "m": 60,
       "b": 2,
       "ba": 1,
-      "img": "",
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
       "tg": [
         "sea",
         "pool",
@@ -1137,7 +1139,8 @@
         "ru": "Пентхаус в новой 10-этажной резиденции Up Town на площади Пьяцца Драго (9 квартир), класс A4. Код 671C.",
         "en": "Penthouse in the new 10-storey Up Town residence on Piazza Drago (9 units), energy class A4. Ref. 671C.",
         "it": "Attico nel nuovo residence di 10 piani Up Town in Piazza Drago (9 unità), classe A4. Cod. 671C."
-      }
+      },
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
     },
     {
       "r": "IPC-61",
@@ -1158,7 +1161,8 @@
         "ru": "Трёхкомнатные апартаменты в новостройке 2024 года с бассейном в Lido Centro Ovest, класс A4. Код 937P.",
         "en": "Two-bedroom apartment in a 2024 building with a pool in Lido Centro Ovest, energy class A4. Ref. 937P.",
         "it": "Trilocale in complesso del 2024 con piscina a Lido Centro Ovest, classe A4. Cod. 937P."
-      }
+      },
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
     },
     {
       "r": "IPC-62",
@@ -1178,7 +1182,8 @@
         "ru": "Просторные апартаменты в доме 2025 года с боковым видом на море рядом с пляжем в Lido Centro Ovest, класс A4. Код 943C.",
         "en": "Spacious apartment in a 2025 building with a side sea view near the beach in Lido Centro Ovest, energy class A4. Ref. 943C.",
         "it": "Ampio appartamento del 2025 con vista mare laterale vicino alla spiaggia a Lido Centro Ovest, classe A4. Cod. 943C."
-      }
+      },
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
     },
     {
       "r": "IPC-63",
@@ -1199,7 +1204,8 @@
         "ru": "Апартаменты в новой резиденции Residence Soraya на Viale Venezia (Immobiliare Stella): светлая гостиная с кухней, две спальни и терраса.",
         "en": "Apartment in the new Residence Soraya on Viale Venezia (Immobiliare Stella): bright open-plan living area, two bedrooms and terrace.",
         "it": "Appartamento nel nuovo Residence Soraya in Viale Venezia (Immobiliare Stella): zona giorno luminosa, due camere e terrazzo."
-      }
+      },
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
     }
   ]
 }

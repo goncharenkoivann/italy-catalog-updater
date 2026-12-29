@@ -30,6 +30,14 @@ HEADERS = {
 
 SSL_CTX = ssl.create_default_context()
 
+CITY_FALLBACK_IMG = {
+    "jesolo": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "venezia": "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=900&q=80",
+    "treviso": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80",
+    "padova": "https://images.unsplash.com/photo-1534445867742-43195f401b6c?auto=format&fit=crop&w=900&q=80",
+    "abano": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+}
+
 
 def fetch_url(url: str, timeout: int = 15):
     req = urllib.request.Request(url, headers=HEADERS)
@@ -185,6 +193,10 @@ def main():
         next_num = next_ref_number(kept)
         added = discover_stella_jesolo(existing_srcs, next_num, max_add=min(5, 60 - len(kept)))
         kept.extend(added)
+
+    for it in kept:
+        if not it.get("img"):
+            it["img"] = CITY_FALLBACK_IMG.get(it.get("c"), CITY_FALLBACK_IMG["jesolo"])
 
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%d.%m.%Y")
     data["asof"] = today
